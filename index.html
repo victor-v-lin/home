@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Victor Lin — GTM Product Marketing Manager & Developer</title>
+  <link id="favicon" rel="icon" type="image/jpeg" href="./assets/Gemini_Generated_Image_bde1ff8922fd3649.jpeg" />
   <style>
     :root {
       --bg: #07080a;
@@ -98,12 +99,14 @@
     }
 
     .logo-wrap {
-      width: 26px;
-      height: 26px;
+      width: 28px;
+      height: 28px;
       display: grid;
       place-items: center;
-      border-radius: 6px;
+      border-radius: 7px;
       overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--surface);
       flex-shrink: 0;
     }
 
@@ -111,6 +114,7 @@
       width: 100%;
       height: 100%;
       object-fit: contain;
+      display: block;
     }
 
     .nav-right {
@@ -175,25 +179,27 @@
     .hero-grid {
       position: relative;
       display: grid;
-      grid-template-columns: 200px 1fr;
+      grid-template-columns: 204px 1fr;
       gap: 44px;
       align-items: center;
     }
 
     .avatar-frame {
-      width: 196px;
-      height: 196px;
+      width: 200px;
+      height: 200px;
       border-radius: 999px;
       padding: 4px;
-      background: linear-gradient(145deg, var(--border-strong), transparent 70%);
+      background: linear-gradient(145deg, var(--brand-blue), var(--border-strong) 45%, transparent 80%);
       border: 1px solid var(--border);
       position: relative;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
     }
 
     .avatar-frame img {
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: center top;
       border-radius: 999px;
       display: block;
     }
@@ -423,9 +429,16 @@
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
+      align-items: center;
       gap: 12px;
       font-size: 0.82rem;
       color: var(--text-muted);
+    }
+
+    .footer-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
     }
 
     @media (max-width: 860px) {
@@ -437,9 +450,7 @@
         width: 136px;
         height: 136px;
       }
-      .grid-3 {
-        grid-template-columns: 1fr;
-      }
+      .grid-3,
       .grid-2 {
         grid-template-columns: 1fr;
       }
@@ -461,11 +472,12 @@
       <a href="#" class="brand">
         <span class="logo-wrap">
           <img
-            src="./assets/logo-v.png"
+            id="navLogo"
+            src="./assets/Gemini_Generated_Image_bde1ff8922fd3649.jpeg"
             alt="Victor Lin V logo"
             onerror="this.style.display='none'; document.getElementById('svgLogoFallback').style.display='block';"
           />
-          <svg id="svgLogoFallback" style="display:none;width:24px;height:24px;" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <svg id="svgLogoFallback" style="display:none;width:20px;height:20px;" viewBox="0 0 36 36" fill="none" aria-hidden="true">
             <path d="M5 9H12.2L18 17.5L23.8 9H31L20.5 23.8L18 20.2L15.5 23.8L5 9Z" fill="#2f6df6"/>
             <path d="M10.5 19.5L18 30L25.5 19.5L22.1 19.5L18 25.3L13.9 19.5H10.5Z" fill="#2f6df6"/>
           </svg>
@@ -492,7 +504,7 @@
       <div class="hero-grid">
         <div class="avatar-frame">
           <img
-            src="./assets/avatar.jpg"
+            src="./assets/1588714714404.jpg"
             alt="Victor Lin portrait"
             onerror="this.style.display='none'; document.getElementById('avatarFallback').style.display='flex';"
           />
@@ -709,7 +721,17 @@
     </section>
 
     <footer>
-      <span>© 2026 Victor Lin</span>
+      <span class="footer-brand">
+        <img
+          id="footerLogo"
+          src="./assets/Gemini_Generated_Image_bde1ff8922fd3649.jpeg"
+          alt=""
+          width="18"
+          height="18"
+          style="border-radius:4px;object-fit:contain;"
+        />
+        <span>© 2026 Victor Lin</span>
+      </span>
       <span>Minimalist portfolio · HTML &amp; CSS</span>
     </footer>
   </main>
@@ -718,11 +740,25 @@
     const btn = document.getElementById("themeToggle");
     const label = document.getElementById("themeLabel");
     const root = document.documentElement;
+    const navLogo = document.getElementById("navLogo");
+    const footerLogo = document.getElementById("footerLogo");
+    const favicon = document.getElementById("favicon");
+
+    const DARK_LOGO = "./assets/Gemini_Generated_Image_bde1ff8922fd3649.jpeg";
+    const LIGHT_LOGO = "./assets/Gemini_Generated_Image_bde1ff8922fd3649 (1).png";
+
+    function syncThemeAssets(theme) {
+      const nextLogo = theme === "light" ? LIGHT_LOGO : DARK_LOGO;
+      navLogo.src = nextLogo;
+      footerLogo.src = nextLogo;
+      favicon.href = nextLogo;
+      label.textContent = theme === "dark" ? "Light" : "Dark";
+    }
 
     btn.addEventListener("click", () => {
       const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
       root.setAttribute("data-theme", next);
-      label.textContent = next === "dark" ? "Light" : "Dark";
+      syncThemeAssets(next);
     });
   </script>
 </body>
