@@ -320,3 +320,286 @@
     .project-links {
       display: flex;
       gap: 14px;
+      margin-top: 16px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      font-size: 0.82rem;
+      font-weight: 500;
+    }
+
+    .project-links a {
+      color: var(--text);
+    }
+
+    .project-links a.secondary {
+      color: var(--text-muted);
+    }
+
+    .project-links a:hover {
+      text-decoration: underline;
+    }
+
+    /* Skills Grid */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+    }
+
+    .skill-group h3 {
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .skill-group p {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    /* Footer */
+    footer {
+      padding: 40px 0 64px;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    @media (max-width: 640px) {
+      .nav-links a {
+        display: none;
+      }
+      header {
+        padding: 56px 0 40px;
+      }
+      section {
+        padding: 40px 0;
+      }
+      .card {
+        padding: 18px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="container nav-inner">
+      <a href="#" class="brand">Victor Lin</a>
+      <div class="nav-links">
+        <a href="#experience">Experience</a>
+        <a href="#projects">GitHub Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <button class="theme-btn" id="themeToggle" aria-label="Toggle color theme">Light</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <header>
+      <p class="eyebrow">Union City, CA · San Francisco Bay Area</p>
+      <h1>Victor Lin</h1>
+      <p class="subtitle">
+        GTM Product Marketing Manager with 7+ years launching B2B enterprise SaaS products across fintech, payments, e-commerce, tax, AI, biometrics, authentication, cloud, and security—plus a builder of minimalist dark-mode web &amp; iOS apps.
+      </p>
+      <div class="contact-row">
+        <a href="mailto:[removed]">[removed]</a>
+        <a href="tel:[removed]">[removed]</a>
+      </div>
+      <div class="cta-row">
+        <a href="https://drive.google.com/file/d/11i5RzxGYAwS4nSKy8GcZG1EQrZ7oBzFV/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download Resume</a>
+        <a href="https://www.linkedin.com/in/victor-v-lin" target="_blank" rel="noopener noreferrer" class="btn">LinkedIn</a>
+        <a href="https://github.com/victor-v-lin" target="_blank" rel="noopener noreferrer" class="btn">GitHub</a>
+        <a href="https://tinyurl.com/victor-lin-portfolio" target="_blank" rel="noopener noreferrer" class="btn">Portfolio</a>
+        <a href="https://linktr.ee/victor_v_lin" target="_blank" rel="noopener noreferrer" class="btn">LinkTree</a>
+      </div>
+    </header>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="stack">
+        <article class="card">
+          <div class="card-header">
+            <h3 class="card-title">IaaS Services Marketing Manager <span class="card-company">· Hitachi Vantara (Contract)</span></h3>
+            <span class="card-date">Jan 2026 – Present</span>
+          </div>
+          <p class="card-meta">San Jose, CA</p>
+          <ul>
+            <li>Manage GTM launches for Hitachi EverFlex, a pay-per-use solution spanning Infrastructure as a Service, Storage as a Service, VSP One, Hybrid Cloud, Managed Services, and AI Data Hub as a Service.</li>
+            <li>Lead development of technical sales enablement assets including datasheets, blogs, diagrams, presentations, webpages, solution briefs, FAQs, e-books, and demo videos.</li>
+            <li>Conduct internal and competitive market research to craft targeted messaging for IT managers, partners, leadership, and data center managers while analyzing campaign data.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h3 class="card-title">Product Marketing Manager III <span class="card-company">· Amazon Web Services (AWS) (Contract)</span></h3>
+            <span class="card-date">Mar 2025 – Oct 2025</span>
+          </div>
+          <p class="card-meta">San Francisco, CA</p>
+          <ul>
+            <li>Led 0–1 GTM strategy and execution for Amazon One, a $40M+ annual revenue biometric payment and authentication IaaS/SaaS service across Healthcare, Retail, Travel, Enterprise, and Sports.</li>
+            <li>Owned the Healthcare vertical strategy ensuring compliance with strict legal and data privacy standards, and delivered a Tier 1 launch with 10+ assets via AEM.</li>
+            <li>Supported additional AWS Secure Work products including Just Walk Out (autonomous retail) and End User Computing.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h3 class="card-title">Product Marketing Manager (AvaTax) <span class="card-company">· Avalara (Contract)</span></h3>
+            <span class="card-date">Feb 2023 – Jan 2025</span>
+          </div>
+          <p class="card-meta">San Jose, CA</p>
+          <ul>
+            <li>Managed GTM releases for a $1B+ revenue B2B tax SaaS company, overseeing a $1M+ marketing budget across agencies, market research, and content development.</li>
+            <li>Led a Tier 1 launch (10+ deliverables) for AvaTax for Accounts Payable and managed 15+ customer case studies, videos, and sales enablement decks.</li>
+            <li>Improved marketing process efficiency by 50%+ through JIRA workflows, wiki documentation, beta feedback, and A/B testing backed by Power BI, Salesforce, and Adobe Analytics.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h3 class="card-title">GTM Product Marketing Specialist III (Payments) <span class="card-company">· eBay (Contract)</span></h3>
+            <span class="card-date">Jul 2020 – Jan 2023</span>
+          </div>
+          <p class="card-meta">San Jose, CA</p>
+          <ul>
+            <li>Executed onboarding and retention GTM campaigns for eBay's $2B+ ARR managed payments system, helping migrate 18M+ sellers.</li>
+            <li>Created 100+ global product demo videos generating 2.5M+ views and managed $500K+ YouTube campaigns reaching 2.7M users (11M impressions).</li>
+            <li>Launched managed payments, on-demand payouts, debit card payouts, KYC, and seller onboarding while overseeing dynamic landing pages and a marketing coordinator.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h3 class="card-title">Product Marketing Associate (Commerce Cloud) <span class="card-company">· Salesforce (Contract)</span></h3>
+            <span class="card-date">Aug 2018 – Mar 2020</span>
+          </div>
+          <p class="card-meta">San Francisco, CA</p>
+          <ul>
+            <li>Led release marketing for Salesforce Commerce Cloud ($2.5B+ revenue, 35% YoY growth) with technical release notes, demos, and decks for a 346K+ audience.</li>
+            <li>Planned major tech events including Dreamforce, tracked 10+ events in Google Sheets, and generated 800+ leads via email marketing.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>GitHub Projects</h2>
+      <div class="grid">
+        <article class="card project-card">
+          <div>
+            <h3 class="card-title">FirstIndex</h3>
+            <p class="project-desc">Beginner-friendly investing learning app featuring a compound interest simulator, Rule of 72 estimator, expenses calculator, ETF overlap notes, and a 20-term glossary.</p>
+            <div class="pills">
+              <span class="pill">Finance</span>
+              <span class="pill">iOS / Web</span>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="https://victor-v-lin.github.io/FirstIndex/" target="_blank" rel="noopener noreferrer">Live App ↗</a>
+            <a href="https://github.com/victor-v-lin/FirstIndex" target="_blank" rel="noopener noreferrer" class="secondary">GitHub Repo</a>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <div>
+            <h3 class="card-title">Deeper</h3>
+            <p class="project-desc">Intentional conversation starter deck with 180 prompts across 12 categories, swipe deck, Regular/Christian modes, discussion timers, favorites, and custom questions.</p>
+            <div class="pills">
+              <span class="pill">Social</span>
+              <span class="pill">LocalStorage</span>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="https://victor-v-lin.github.io/Deeper/" target="_blank" rel="noopener noreferrer">Live App ↗</a>
+            <a href="https://github.com/victor-v-lin/Deeper" target="_blank" rel="noopener noreferrer" class="secondary">GitHub Repo</a>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <div>
+            <h3 class="card-title">Selah</h3>
+            <p class="project-desc">Minimalist friend prayer tracker with Pray, Mine, and Friends tabs, one-request focus view, encouragement notes, undo toast, and dark mode.</p>
+            <div class="pills">
+              <span class="pill">Utility</span>
+              <span class="pill">iOS / Web</span>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="https://victor-v-lin.github.io/Selah/" target="_blank" rel="noopener noreferrer">Live App ↗</a>
+            <a href="https://github.com/victor-v-lin/Selah" target="_blank" rel="noopener noreferrer" class="secondary">GitHub Repo</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Core Competencies &amp; Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="card skill-group">
+          <h3>Product Marketing</h3>
+          <p>GTM Strategy, Positioning &amp; Messaging Frameworks, Tier 1 Launches, Sales Enablement, Battlecards, Competitive Intelligence, Case Studies, Personas &amp; Segmentation, IaaS &amp; Services Marketing.</p>
+        </div>
+        <div class="card skill-group">
+          <h3>Software &amp; AI</h3>
+          <p>JIRA, Confluence, Salesforce CRM, Power BI, AEM, Figma, Adobe Creative Cloud, HighSpot, Brandfolder, Crayon, ChatGPT, Claude, CoPilot, Prompt Engineering, Smartsheet, Qualtrics.</p>
+        </div>
+        <div class="card skill-group">
+          <h3>Campaigns &amp; Analytics</h3>
+          <p>Adobe Analytics, Google Analytics &amp; Ads, YouTube Ads, Meta Ads, SEO/SEM, Email &amp; Event Marketing, A/B Testing, KPI Tracking, Tableau, Excel (VLOOKUP, Pivot Tables).</p>
+        </div>
+        <div class="card skill-group">
+          <h3>Project &amp; Cross-Functional</h3>
+          <p>Budgeting ($1M+), Agency &amp; Vendor Management, SOWs, Allocadia, Adobe Workfront, Agile/SDLC, Voice of the Customer (VOC), Partnering across Product, Sales, Engineering, and Legal.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="stack">
+        <article class="card">
+          <div class="card-header">
+            <h3 class="card-title">B.S. in Marketing &amp; Management <span class="card-company">· Purdue University</span></h3>
+            <span class="card-date">Aug 2014 – May 2018</span>
+          </div>
+          <p class="card-meta">West Lafayette, IN</p>
+          <ul>
+            <li>Concentration in Management Information Systems (MIS)</li>
+            <li>Minor in Organizational Leadership and Supervision</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h3 class="card-title">Responsive Web Design &amp; Algorithms <span class="card-company">· freeCodeCamp</span></h3>
+            <span class="card-date">Feb 2020 – Sep 2020</span>
+          </div>
+          <ul>
+            <li>Completed JavaScript, HTML, CSS, and SQL coursework in the Full Stack Development curriculum.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <span>© 2026 Victor Lin</span>
+      <span>Built with clean HTML &amp; CSS</span>
+    </footer>
+  </main>
+
+  <script>
+    const btn = document.getElementById("themeToggle");
+    const root = document.documentElement;
+    btn.addEventListener("click", () => {
+      const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      btn.textContent = next === "dark" ? "Light" : "Dark";
+    });
+  </script>
+</body>
+</html>
