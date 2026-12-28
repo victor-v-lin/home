@@ -1,93 +1,322 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Victor Lin - Portfolio</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <header class="header">
-    <div class="container">
-      <h1>Victor Lin</h1>
-      <p>Product Marketing Manager | Software Developer | Tech</p>
-      <p>Based in San Jose, CA</p>
-    </div>
-  </header>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Victor Lin — GTM Product Marketing Manager & Developer</title>
+  <style>
+    :root {
+      --bg: #000000;
+      --surface: #0d0d0d;
+      --surface-hover: #141414;
+      --border: #222222;
+      --text: #f5f5f7;
+      --text-muted: #9a9aa2;
+      --accent: #ffffff;
+      --pill-bg: #161618;
+      --pill-text: #d1d1d6;
+      --max-w: 880px;
+      --radius: 14px;
+    }
 
-  <section class="about">
-    <div class="container">
-      <h2>About Me</h2>
-      <p>Hi! My name is Victor.</p></br>
-      <p>I currently work as a Product Marketing Manager at Avalara, based in San Jose, CA. I lead go-to-market activities and develop a variety of marketing materials for tax compliance software. I am also a web developer passionate about creating practical and useful projects.</p></br>
-      <p>I graduated from Purdue University in 2018 with a Bachelor of Science in Marketing and Management. I previously worked in Product Marketing at eBay and Salesforce.</p>
-    </div>
-  </section>
+    [data-theme="light"] {
+      --bg: #fafafa;
+      --surface: #ffffff;
+      --surface-hover: #f2f2f5;
+      --border: #e5e5ea;
+      --text: #111113;
+      --text-muted: #5c5c66;
+      --accent: #111113;
+      --pill-bg: #efefef;
+      --pill-text: #333338;
+    }
 
-  <section class="education">
-    <div class="container">
-      <h2>Education</h2></br>
-      <div class="project">
-        <h3>Bachelor of Science in Marketing and Management from Purdue University</h3>
-        <h4>August 2014 - May 2018</h4>
-        <p>- Concentration in Management Information Systems</p>
-        <p>- Minored in Organizational Leadership and Supervision</p>
-      </div>
-      <div class="project">
-        <h3>Web Development, Responsive Web Design + Algorithms and Data Structures from FreeCodeCamp</h3>
-        <h4>Feburary 2020 - September 2020</h4>
-        <p>- Learned JavaScript, HTML, CSS, SQL</p>
-        <p>- Coded through FreeCodeCamp's Full Stack Development Program</p>
-      </div>
-    </div>
-  </section>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-  <section class="experience">
-    <div class="container">
-      <h2>Experience</h2></br>
-      <div class="project">
-        <h3>Product Marketing Manager at Avalara, Cross-Products</h3>
-        <h4>February 2023 - Present</h4>
-        <p>- Lead the customer case study intake process and develop customer stories on the website</p>
-        <p>- Manage product marketing management team requests on JIRA boards</p>
-        <p>- Maintain team wiki page, team content calendar, newsletters, sales enablement materials, processes, and documentation</p>
-      </div>
-      <div class="project">
-        <h3>Product Marketing Specialist at eBay, Payments</h3>
-        <h4>September 2020 - December 2022</h4>
-        <p>- Led development of demo and marketing videos for eBay Payments</p>
-        <p>- Developed dynamic landing web pages for the payments onboarding process for customers</p>
-        <p>- Managed social media campaigns</p>
-      </div>
-      <div class="project">
-        <h3>Product Marketing Associate at Salesforce, Commerce Cloud</h3>
-        <h4>August 2018 - February 2020</h4>
-        <p>- Owned release marketing for Salesforce Commerce Cloud. Developed marketing materials</p>
-        <p>- Planned large technology events, helping with logistics and campaigns</p>
-        <p>- Connected sales teams with new customers and managed pipeline</p>
-      </div>
-      <!-- Add more project sections as needed -->
-    </div>
-  </section>
+    html {
+      scroll-behavior: smooth;
+    }
 
-  <section class="links">
-    <div class="container">
-      <h2>Links</h2>
-      <a href="https://drive.google.com/file/d/11i5RzxGYAwS4nSKy8GcZG1EQrZ7oBzFV/view?usp=sharing" target="_blank" class="resume-link">Resume</a>
-    </div>
-  </section>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
 
-  <section class="portfolio">
-    <div class="container">
-      <a href="https://tinyurl.com/victor-lin-portfolio" target="_blank" class="resume-link">Portfolio</a>
-    </div>
-  </section>
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
 
-  <section class="linktree">
-    <div class="container">
-      <a href="https://linktr.ee/victor_v_lin" target="_blank" class="resume-link">LinkTree</a>
-    </div>
-  </section>
-</br>
-</body>
-</html>
+    .container {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Navigation */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background-color: rgba(0, 0, 0, 0.82);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    [data-theme="light"] nav {
+      background-color: rgba(250, 250, 250, 0.85);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 60px;
+    }
+
+    .brand {
+      font-weight: 600;
+      font-size: 0.95rem;
+      letter-spacing: -0.01em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    .theme-btn {
+      background: var(--pill-bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 0.78rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color 0.15s ease;
+    }
+
+    .theme-btn:hover {
+      background: var(--surface-hover);
+    }
+
+    /* Hero */
+    header {
+      padding: 80px 0 56px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .eyebrow {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: clamp(2.2rem, 5vw, 3.3rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.08;
+      margin-bottom: 16px;
+    }
+
+    .subtitle {
+      font-size: 1.08rem;
+      color: var(--text-muted);
+      max-width: 680px;
+      margin-bottom: 24px;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 26px;
+    }
+
+    .contact-row a:hover {
+      color: var(--text);
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      transition: background-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .btn:hover {
+      background: var(--surface-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--bg);
+      border-color: var(--accent);
+    }
+
+    .btn-primary:hover {
+      opacity: 0.9;
+      background: var(--accent);
+    }
+
+    /* Sections */
+    section {
+      padding: 56px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+    }
+
+    h2 {
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 26px;
+    }
+
+    /* Experience & Cards */
+    .stack {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .card:hover {
+      background: var(--surface-hover);
+      border-color: #333338;
+    }
+
+    [data-theme="light"] .card:hover {
+      border-color: #c7c7cc;
+    }
+
+    .card-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .card-title {
+      font-size: 1.02rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    .card-company {
+      color: var(--text-muted);
+      font-weight: 400;
+    }
+
+    .card-date {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .card-meta {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    .card ul {
+      margin-top: 8px;
+      padding-left: 18px;
+      color: var(--text-muted);
+      font-size: 0.93rem;
+    }
+
+    .card li + li {
+      margin-top: 6px;
+    }
+
+    /* Projects Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 14px;
+    }
+
+    .project-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+    }
+
+    .project-desc {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-top: 8px;
+    }
+
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 14px;
+    }
+
+    .pill {
+      font-size: 0.72rem;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--pill-bg);
+      color: var(--pill-text);
+      border: 1px solid var(--border);
+    }
+
+    .project-links {
+      display: flex;
+      gap: 14px;
