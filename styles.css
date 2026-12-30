@@ -147,3 +147,7 @@ footer { display: flex; align-items: center; justify-content: center; gap: 9px; 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 @media print { .dock, .round { display: none; } }
 .nb { white-space: nowrap; }
+.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-bottom: 12px; }
+.stats li { background: var(--card); border-radius: 20px; box-shadow: var(--shadow); padding: 16px 12px; text-align: center; }
+.stats b { display: block; font: 700 clamp(1.45rem, 6vw, 2.1rem)/1.15 var(--serif); color: var(--brand); }
+.stats span { display: block; margin-top: 4px; color: var(--muted); font-size: .8rem; line-height: 1.35; }
