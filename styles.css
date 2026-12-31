@@ -1,4 +1,4 @@
-/* Colors, type and shapes match the vLin apps (Altar, Cedar, Deeper, Write, FirstIndex, Say, Brief) */
+/* Colors, type and shapes match the vLin apps (Altar, Cedar, Lambfold, Deeper, Write, FirstIndex, Say, Brief) */
 :root {
   --bg: #F7F4EE; --card: #FFFFFF; --soft: #EFEBE2; --text: #1D241F; --muted: #5E665F; --line: rgba(29,36,31,.09);
   --brand: #1F55DB; --on-brand: #FFFFFF; --accent: var(--brand); --accent-soft: #E3EAFB;
@@ -127,6 +127,7 @@ footer .btn { min-height: 42px; border: 1px solid var(--line); font-size: .92rem
 @media (max-width: 480px) { .more { padding-left: 20px; } }
 @media (min-width: 700px) {
   .grid { grid-template-columns: 1fr 1fr; }
+  .family { grid-column: 1 / -1; }
   .card.app, .family { padding: 26px; }
   .hello { padding: 48px; }
 }
