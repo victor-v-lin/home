@@ -1,4 +1,4 @@
-/* Colors, type and shapes match the vLin apps (Altar, Cedar, Lambfold, Deeper, Write, FirstIndex, Say, Brief) */
+/* Colors, type and shapes match the vLin Labs apps (Altar, Cedar, Lambfold, Deeper, Write, FirstIndex, Say, Brief) */
 :root {
   --bg: #F7F4EE; --card: #FFFFFF; --soft: #EFEBE2; --text: #1D241F; --muted: #5E665F; --line: rgba(29,36,31,.09);
   --brand: #1F55DB; --on-brand: #FFFFFF; --accent: var(--brand); --accent-soft: #E3EAFB;
@@ -18,11 +18,11 @@
 #altar { --accent: #8F5A2E; --accent-soft: #F7E8D8; } #cedar { --accent: #2C6A4A; --accent-soft: #E2EFE6; }
 #firstindex { --accent: #0F7A36; --accent-soft: #DFF3E5; } #deeper { --accent: #176B7D; --accent-soft: #DDEFF1; }
 #write { --accent: #2F57C8; --accent-soft: #E4EAFB; } #say { --accent: #8C3A7C; --accent-soft: #F6E4F2; }
-#brief { --accent: #5C3F74; --accent-soft: #EDE5F4; }
+#brief { --accent: #5C3F74; --accent-soft: #EDE5F4; } #lambfold { --accent: #46569F; --accent-soft: #E5E8F7; }
 [data-theme="dark"] #altar { --accent: #E0AD78; --accent-soft: #38291A; } [data-theme="dark"] #cedar { --accent: #86CBA2; --accent-soft: #1E3327; }
 [data-theme="dark"] #firstindex { --accent: #7FD69C; --accent-soft: #1A3423; } [data-theme="dark"] #deeper { --accent: #84D2D0; --accent-soft: #143339; }
 [data-theme="dark"] #write { --accent: #9DB6FF; --accent-soft: #1F2A47; } [data-theme="dark"] #say { --accent: #EBA3DD; --accent-soft: #3B2036; }
-[data-theme="dark"] #brief { --accent: #CDB2E6; --accent-soft: #30243C; }
+[data-theme="dark"] #brief { --accent: #CDB2E6; --accent-soft: #30243C; } [data-theme="dark"] #lambfold { --accent: #B3BDF7; --accent-soft: #2A3154; }
 
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 html { -webkit-text-size-adjust: 100%; background: var(--bg); scroll-padding-top: 84px; }
