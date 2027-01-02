@@ -165,3 +165,17 @@ footer .btn { min-height: 42px; border: 1px solid var(--line); font-size: .92rem
 .stats li { background: var(--card); border-radius: 20px; box-shadow: var(--shadow); padding: 16px 12px; text-align: center; }
 .stats b { display: block; font: 700 clamp(1.45rem, 6vw, 2.1rem)/1.15 var(--serif); color: var(--brand); }
 .stats span { display: block; margin-top: 4px; color: var(--muted); font-size: .8rem; line-height: 1.35; }
+
+/* A website's top bar on a computer: logo on the left, links on the right, always in view. Phones and tablets keep the bar at the bottom. */
+@media (min-width: 940px) {
+  html { overflow-x: clip; }
+  .bar { position: sticky; top: 0; z-index: 19; height: 72px; min-height: 0; margin-inline: calc(50% - 50vw); padding: 0 max(20px, calc(50vw - 520px)); background: var(--glass); -webkit-backdrop-filter: blur(22px) saturate(1.6); backdrop-filter: blur(22px) saturate(1.6); border-bottom: 1px solid var(--line); }
+  .bar .round { width: 42px; height: 42px; background: var(--soft); box-shadow: none; }
+  .dock { top: 15px; left: auto; right: calc(max(20px, 50vw - 520px) + 54px); transform: none; gap: 2px; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .dock a { min-height: 42px; padding: 0 15px; font-size: .95rem; }
+  .dock a svg { display: none; }
+  .dock a[aria-current] { background: none; color: var(--accent); }
+  .dock a[href="#donate"] { margin-left: 8px; padding: 0 20px; background: var(--brand); color: var(--on-brand); }
+  html { scroll-padding-top: 96px; }
+}
+@media (min-width: 940px) and (hover: hover) { .dock a:not([href="#donate"]):hover { color: var(--text); } }
