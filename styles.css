@@ -2,7 +2,7 @@
 :root {
   --bg: #F7F4EE; --card: #FFFFFF; --soft: #EFEBE2; --text: #1D241F; --muted: #5E665F; --line: rgba(29,36,31,.09);
   --brand: #1F55DB; --on-brand: #FFFFFF; --accent: var(--brand); --accent-soft: #E3EAFB;
-  --sage: #2C6A4A; --sage-soft: #E2EFE6; --gold: #8A5F0E; --gold-soft: #F8EDD3; --rose: #98395A; --rose-soft: #F9E4EA;
+  --sage: #2C6A4A; --sage-soft: #E2EFE6; --gold: #8A5F0E; --on-gold: #FFFFFF; --gold-soft: #F8EDD3; --rose: #98395A; --rose-soft: #F9E4EA;
   --glass: rgba(255,255,255,.86); --shadow: 0 8px 28px rgba(40,50,42,.10);
   --serif: ui-serif, "New York", Georgia, serif;
   color-scheme: light;
@@ -10,7 +10,7 @@
 :root[data-theme="dark"] {
   --bg: #0F1411; --card: #19201B; --soft: #232C26; --text: #EFF2EC; --muted: #9FAAA1; --line: rgba(239,242,236,.10);
   --brand: #9DB6FF; --on-brand: #0A1430; --accent-soft: #1F2A47;
-  --sage: #86CBA2; --sage-soft: #1E3327; --gold: #E8BF66; --gold-soft: #332A16; --rose: #F2A9B8; --rose-soft: #3B1B28;
+  --sage: #86CBA2; --sage-soft: #1E3327; --gold: #E8BF66; --on-gold: #241A05; --gold-soft: #332A16; --rose: #F2A9B8; --rose-soft: #3B1B28;
   --glass: rgba(27,35,30,.88); --shadow: 0 10px 30px rgba(0,0,0,.45);
   color-scheme: dark;
 }
@@ -119,6 +119,14 @@ summary::-webkit-details-marker { display: none; }
 .hello { padding: 32px 24px; }
 .hello p { margin: 8px 0 22px; }
 .hello .btn { overflow-wrap: anywhere; }
+/* Donate card, same as the one on vLin Labs */
+.give { padding: 32px 24px; background: var(--gold-soft); }
+.give p { max-width: 56ch; margin: 8px 0 22px; }
+.give .btn { background: var(--card); }
+.give .btn.primary { background: var(--gold); color: var(--on-gold); }
+.give :focus-visible { outline-color: var(--gold); }
+@media (max-width: 519px) { .give .btn { width: 100%; } }
+section.near { padding-top: 14px; }
 footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px; margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: .88rem; }
 footer p { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 0; }
 footer a:not(.btn) { text-underline-offset: 3px; }
@@ -129,7 +137,7 @@ footer .btn { min-height: 42px; border: 1px solid var(--line); font-size: .92rem
   .grid { grid-template-columns: 1fr 1fr; }
   .family { grid-column: 1 / -1; }
   .card.app, .family { padding: 26px; }
-  .hello { padding: 48px; }
+  .hello, .give { padding: 48px; }
 }
 @media (min-width: 940px) {
   body { padding-bottom: 48px; }
